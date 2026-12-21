@@ -1,0 +1,5 @@
+Bundle ID 资源匹配：com.scan.convert.halo -> UJBJW32D4Z
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.scan.convert.halo profile=appstore-com.scan.convert.halo-20261221100250919 [id=6T3XBQ54K2] uuid=68c88af4-ad88-47f5-90ca-19387cc97c4d
+签名明细：主应用 ToolsYedanVnqwy (com.scan.convert.halo) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：iCloud Documents、Keychain Sharing、iCloud Services、App Groups（group.com.dan.ye）、iCloud Containers
+Error: 签名预检失败（3 项）：主应用 ToolsYedanVnqwy (com.scan.convert.halo) iCloud Documents 未授权：iCloud.com.scan.convert.halo | 主应用 ToolsYedanVnqwy (com.scan.convert.halo) 描述文件缺少 iCloud Services权限（com.apple.developer.icloud-services） | 主应用 ToolsYedanVnqwy (com.scan.convert.halo) 描述文件缺少 iCloud Containers权限（com.apple.developer.icloud-container-identifiers） | 签名明细：主应用 ToolsYedanVnqwy (com.scan.convert.halo) App ID 已注册，已自动创建描述文件。能力不匹配，工程要求：iCloud Documents、Keychain Sharing、iCloud Services、App Groups（group.com.dan.ye）、iCloud Containers
